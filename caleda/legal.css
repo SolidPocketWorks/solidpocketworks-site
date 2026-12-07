@@ -5,7 +5,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-
 a{color:var(--blue)}
 header{border-bottom:1px solid var(--line);padding:16px max(5vw,16px)}
 header a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
-header i{width:28px;height:28px;border-radius:8px;background:var(--lime);display:block}
+header img{width:36px;height:36px;display:block;object-fit:contain}
+header a{font-size:20px;letter-spacing:-.02em}
 main{max-width:760px;margin:0 auto;padding:48px max(5vw,16px) 80px}
 h1{font:800 clamp(34px,5vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.03em;margin:0 0 12px}
 h2{font:700 24px/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:44px 0 10px}
